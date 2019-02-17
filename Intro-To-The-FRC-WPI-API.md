@@ -1,2 +1,0 @@
-The FRC WPI API is an Application Programming Interface (api) created by Worcester Polytechnical Institute, for FRC programming teams to use within their code. The API contains specific classes, commands, and other concepts found within this wiki, for FRC teams to use, so they dont have to create every thing from scratch. It can be acessed through the following link:
-[First WPI API](http://first.wpi.edu/FRC/roborio/release/docs/java/)
